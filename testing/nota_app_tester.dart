@@ -19,6 +19,10 @@ extension NotaAppTester on WidgetTester {
     platformDispatcher.textScaleFactorTestValue = textScale;
     addTearDown(platformDispatcher.clearTextScaleFactorTestValue);
 
+    view.physicalSize = const Size(360, 640);
+    view.devicePixelRatio = 1.0;
+    addTearDown(view.reset);
+
     await pumpWidget(NotaApp(initialLocation: location));
   }
 }
