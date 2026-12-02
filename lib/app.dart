@@ -2,10 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:nota/l10n/generated/app_localizations.dart';
 import 'package:nota/routing/router.dart';
+import 'package:nota/routing/routes.dart';
 import 'package:nota/ui/core/themes/app_theme.dart';
 
 class NotaApp extends StatefulWidget {
-  const NotaApp({super.key});
+  const NotaApp({super.key, this.initialLocation = Routes.home});
+  final String initialLocation;
 
   @override
   State<NotaApp> createState() => _NotaAppState();
@@ -17,7 +19,7 @@ class _NotaAppState extends State<NotaApp> {
   @override
   void initState() {
     super.initState();
-    _router = createRouter();
+    _router = createRouter(initialLocation: widget.initialLocation);
   }
 
   @override

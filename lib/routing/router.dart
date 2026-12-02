@@ -6,8 +6,8 @@ import 'package:nota/ui/foods/widgets/foods_screen.dart';
 import 'package:nota/ui/home/widgets/home_screen.dart';
 import 'package:nota/ui/journal/widgets/journal_screen.dart';
 
-GoRouter createRouter() => GoRouter(
-  initialLocation: Routes.home,
+GoRouter createRouter({String initialLocation = Routes.home}) => GoRouter(
+  initialLocation: initialLocation,
   errorBuilder: (context, state) => const NotFoundScreen(),
   routes: [
     StatefulShellRoute.indexedStack(
