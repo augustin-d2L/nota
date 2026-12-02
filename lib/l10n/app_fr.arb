@@ -1,5 +1,12 @@
 {
   "@@locale": "fr",
   "appTitle": "Nota",
-  "homeEmptyMessage": "Rien de noté aujourd'hui pour l'instant."
+  "homeEmptyMessage": "Rien de noté aujourd'hui pour l'instant.",
+  "navHomeLabel": "Accueil",
+  "navJournalLabel": "Journal",
+  "navFoodsLabel": "Aliments",
+  "journalEmptyMessage": "Rien de noté pour ce jour.",
+  "foodsEmptyMessage": "Aucun aliment pour l'instant.",
+  "notFoundMessage": "Cette page n'existe pas.",
+  "notFoundHomeButton": "Retour à l'accueil"
 }

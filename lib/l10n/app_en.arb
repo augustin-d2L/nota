@@ -9,5 +9,40 @@
   "homeEmptyMessage": "Nothing logged yet today.",
   "@homeEmptyMessage": {
     "description": "Home screen, when the day has no entries."
+  },
+
+  "navHomeLabel": "Home",
+  "@navHomeLabel": {
+    "description": "Bottom navigation tab label for the home screen. One short word."
+  },
+
+  "navJournalLabel": "Journal",
+  "@navJournalLabel": {
+    "description": "Bottom navigation tab label for the food journal screen. One short word."
+  },
+
+  "navFoodsLabel": "Foods",
+  "@navFoodsLabel": {
+    "description": "Bottom navigation tab label for the foods screen, where foods are browsed and added. One short word."
+  },
+
+  "journalEmptyMessage": "Nothing logged for this day.",
+  "@journalEmptyMessage": {
+    "description": "Journal screen, when the selected day has no entries."
+  },
+
+  "foodsEmptyMessage": "No foods yet.",
+  "@foodsEmptyMessage": {
+    "description": "Foods screen, when there are no foods to show."
+  },
+
+  "notFoundMessage": "This page doesn't exist.",
+  "@notFoundMessage": {
+    "description": "Shown when the requested page does not exist, for example after opening an expired link."
+  },
+
+  "notFoundHomeButton": "Back to home",
+  "@notFoundHomeButton": {
+    "description": "Button on the page-not-found screen that takes the user to the home screen."
   }
 }
