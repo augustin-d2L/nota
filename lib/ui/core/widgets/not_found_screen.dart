@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:nota/l10n/generated/app_localizations.dart';
 import 'package:nota/routing/routes.dart';
+import 'package:nota/ui/core/themes/dimens.dart';
 
 class NotFoundScreen extends StatelessWidget {
   const NotFoundScreen({super.key});
@@ -16,7 +17,7 @@ class NotFoundScreen extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             Text(l10n.notFoundMessage),
-            SizedBox(height: 16),
+            const SizedBox(height: Dimens.spacingM),
             FilledButton(
               onPressed: () => context.go(Routes.home),
               child: Text(l10n.notFoundHomeButton),
