@@ -5,6 +5,9 @@ import 'package:nota/routing/routes.dart';
 
 import '../../testing/nota_app_tester.dart';
 
+/// Every screen of the app, checked by the tests below.
+/// Add each new screen here: a screen missing from this list
+/// escapes the accessibility checks without any test failing.
 const screens = [
   (name: 'home', location: Routes.home),
   (name: 'journal', location: Routes.journal),
