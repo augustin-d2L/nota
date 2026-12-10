@@ -24,7 +24,8 @@ jobs:
 
       - name: Ensure domain layer is pure Dart
         run: |
-          if grep -rnE "package:flutter|dart:ui" lib/domain; then
+          if grep -rnE --include='*.dart' \
+            "^\s*(import|export)\s+['\"](package:flutter|dart:ui)" lib/domain; then
             echo "::error::lib/domain must not depend on Flutter"
             exit 1
           fi
